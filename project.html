@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CodeCraft - حلول رقمية متكاملة</title>
+
+  <!-- Cairo -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"/>
+
+  <!-- Your main styles -->
+  <link rel="stylesheet" href="style.css"/>
+
+  
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <nav class="container">
+      <a href="#" class="logo">
+        <span data-lang="ar">CodeCraft</span>
+        <span data-lang="en">CodeCraft</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-link active">
+          <span data-lang="ar">الرئيسية</span>
+          <span data-lang="en">Home</span>
+        </a></li>
+        <li><a href="#services" class="nav-link">
+          <span data-lang="ar">خدماتنا</span>
+          <span data-lang="en">Services</span>
+        </a></li>
+        <li><a href="#about" class="nav-link">
+          <span data-lang="ar">من نحن</span>
+          <span data-lang="en">About</span>
+        </a></li>
+        <li><a href="#portfolio" class="nav-link">
+          <span data-lang="ar">أعمالنا</span>
+          <span data-lang="en">Portfolio</span>
+        </a></li>
+        <li><a href="#contact" class="nav-link">
+          <span data-lang="ar">تواصل معنا</span>
+          <span data-lang="en">Contact</span>
+        </a></li>
+      </ul>
+
+      <div class="header-actions">
+        <button id="langBtn" class="lang-toggle" aria-label="Toggle Language">EN</button>
+        <div class="mobile-menu" aria-label="menu" role="button" tabindex="0">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>
+        <span data-lang="ar">مستقبل التقنية يبدأ هنا</span>
+        <span data-lang="en">The Future of Tech Starts Here</span>
+      </h1>
+      <p>
+        <span data-lang="ar">حلول رقمية متكاملة لتحويل رؤيتك إلى واقع مبهر</span>
+        <span data-lang="en">End-to-end digital solutions that turn your vision into reality</span>
+      </p>
+      <div class="cta-buttons">
+        <a href="#contact" class="btn btn-primary">
+          <i class="fas fa-rocket"></i>
+          <span data-lang="ar">ابدأ مشروعك</span>
+          <span data-lang="en">Start a Project</span>
+        </a>
+        <a href="#services" class="btn btn-secondary">
+          <i class="fas fa-eye"></i>
+          <span data-lang="ar">اكتشف خدماتنا</span>
+          <span data-lang="en">Explore Services</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="main-content">
+    <div class="container">
+      <div class="section">
+        <h2 class="section-title fade-in">
+          <span data-lang="ar">خدماتنا المتميزة</span>
+          <span data-lang="en">Our Premium Services</span>
+        </h2>
+
+        <div class="services-grid">
+          <div class="service-card fade-in">
+            <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+            <h3>
+              <span data-lang="ar">تطوير تطبيقات الجوال</span>
+              <span data-lang="en">Mobile App Development</span>
+            </h3>
+            <p>
+              <span data-lang="ar">تطبيقات ذكية ومبتكرة للأندرويد و iOS بأحدث التقنيات وأفضل معايير الأمان والأداء</span>
+              <span data-lang="en">Smart, innovative apps for Android and iOS with top security and performance</span>
+            </p>
+          </div>
+
+          <div class="service-card fade-in">
+            <div class="service-icon"><i class="fas fa-code"></i></div>
+            <h3>
+              <span data-lang="ar">تصميم المواقع الإلكترونية</span>
+              <span data-lang="en">Web Design & Development</span>
+            </h3>
+            <p>
+              <span data-lang="ar">مواقع عصرية وسريعة ومتجاوبة مع جميع الأجهزة، مصممة لتحقيق أهدافك التجارية</span>
+              <span data-lang="en">Modern, fast, responsive websites designed to meet your business goals</span>
+            </p>
+          </div>
+
+          <div class="service-card fade-in">
+            <div class="service-icon"><i class="fas fa-cogs"></i></div>
+            <h3>
+              <span data-lang="ar">أنظمة ERP/CRM</span>
+              <span data-lang="en">ERP/CRM Systems</span>
+            </h3>
+            <p>
+              <span data-lang="ar">حلول إدارية متكاملة لتنظيم عملياتك وزيادة الكفاءة وتحسين علاقاتك مع العملاء</span>
+              <span data-lang="en">Integrated solutions to streamline operations and enhance customer relations</span>
+            </p>
+          </div>
+
+          <div class="service-card fade-in">
+            <div class="service-icon"><i class="fas fa-cloud"></i></div>
+            <h3>
+              <span data-lang="ar">الحلول السحابية</span>
+              <span data-lang="en">Cloud Solutions</span>
+            </h3>
+            <p>
+              <span data-lang="ar">بنية تحتية سحابية آمنة ومرنة لضمان استمرارية عملك وحماية بياناتك</span>
+              <span data-lang="en">Secure, flexible cloud infrastructure for business continuity and data safety</span>
+            </p>
+          </div>
+
+          <div class="service-card fade-in">
+            <div class="service-icon"><i class="fas fa-chart-line"></i></div>
+            <h3>
+              <span data-lang="ar">التسويق الرقمي</span>
+              <span data-lang="en">Digital Marketing</span>
+            </h3>
+            <p>
+              <span data-lang="ar">استراتيجيات تسويقية ذكية وتحليلات معمقة لزيادة وصولك وتحقيق أهدافك التجارية</span>
+              <span data-lang="en">Smart strategies and deep analytics to boost reach and conversions</span>
+            </p>
+          </div>
+
+          <div class="service-card fade-in">
+            <div class="service-icon"><i class="fas fa-shield-alt"></i></div>
+            <h3>
+              <span data-lang="ar">الأمن السيبراني</span>
+              <span data-lang="en">Cybersecurity</span>
+            </h3>
+            <p>
+              <span data-lang="ar">حماية شاملة لأنظمتك وبياناتك من التهديدات السيبرانية بأحدث تقنيات الأمان</span>
+              <span data-lang="en">Comprehensive protection for systems and data with the latest security tech</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="main-content">
+    <div class="container">
+      <div class="section">
+        <h2 class="section-title fade-in">
+          <span data-lang="ar">من نحن</span>
+          <span data-lang="en">About Us</span>
+        </h2>
+
+        <div class="about-content">
+          <div class="about-text slide-in-left">
+            <h3 class="accent">
+              <span data-lang="ar">رؤيتنا</span>
+              <span data-lang="en">Our Vision</span>
+            </h3>
+            <p>
+              <span data-lang="ar">نحن فريق من المطورين والمصممين المتخصصين في تقديم حلول تقنية مبتكرة ومتطورة. نؤمن بأن التقنية هي مفتاح النجاح في العصر الحديث، ونسعى لتحويل أفكارك إلى واقع رقمي يحقق أهدافك ويتجاوز توقعاتك.</span>
+              <span data-lang="en">We are a team of developers and designers delivering innovative, cutting-edge tech solutions. We believe technology is the key to success, turning ideas into digital experiences that exceed expectations.</span>
+            </p>
+
+            <h3 class="accent">
+              <span data-lang="ar">قيمنا الأساسية</span>
+              <span data-lang="en">Core Values</span>
+            </h3>
+            <ul class="about-values">
+              <li><i class="fas fa-check"></i> <span data-lang="ar">الجودة والإتقان في كل مشروع</span><span data-lang="en">Quality and craftsmanship in every project</span></li>
+              <li><i class="fas fa-check"></i> <span data-lang="ar">الابتكار والتطوير المستمر</span><span data-lang="en">Innovation and continuous improvement</span></li>
+              <li><i class="fas fa-check"></i> <span data-lang="ar">الشراكة الحقيقية مع العملاء</span><span data-lang="en">True partnership with clients</span></li>
+              <li><i class="fas fa-check"></i> <span data-lang="ar">الدعم الفني المتميز</span><span data-lang="en">Outstanding technical support</span></li>
+            </ul>
+          </div>
+
+          <div class="about-stats slide-in-right">
+            <div class="stat-item"><span class="stat-number">150+</span><span class="stat-label"><span data-lang="ar">مشروع منجز</span><span data-lang="en">Completed Projects</span></span></div>
+            <div class="stat-item"><span class="stat-number">50+</span><span class="stat-label"><span data-lang="ar">عميل راضٍ</span><span data-lang="en">Happy Clients</span></span></div>
+            <div class="stat-item"><span class="stat-number">5+</span><span class="stat-label"><span data-lang="ar">سنوات خبرة</span><span data-lang="en">Years of Experience</span></span></div>
+            <div class="stat-item"><span class="stat-number">24/7</span><span class="stat-label"><span data-lang="ar">دعم فني</span><span data-lang="en">Tech Support</span></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portfolio" class="main-content">
+    <div class="container">
+      <div class="section">
+        <h2 class="section-title fade-in">
+          <span data-lang="ar">أعمالنا السابقة</span>
+          <span data-lang="en">Selected Work</span>
+        </h2>
+
+        <div class="portfolio-filter">
+          <button class="filter-btn active" data-filter="all">
+            <span data-lang="ar">جميع المشاريع</span>
+            <span data-lang="en">All</span>
+          </button>
+          <button class="filter-btn" data-filter="mobile">
+            <span data-lang="ar">تطبيقات الجوال</span>
+            <span data-lang="en">Mobile Apps</span>
+          </button>
+          <button class="filter-btn" data-filter="web">
+            <span data-lang="ar">المواقع الإلكترونية</span>
+            <span data-lang="en">Websites</span>
+          </button>
+          <button class="filter-btn" data-filter="erp">
+            <span data-lang="ar">أنظمة ERP</span>
+            <span data-lang="en">ERP Systems</span>
+          </button>
+          <button class="filter-btn" data-filter="marketing">
+            <span data-lang="ar">التسويق الرقمي</span>
+            <span data-lang="en">Digital Marketing</span>
+          </button>
+        </div>
+
+        <div class="portfolio-grid">
+          <div class="portfolio-item fade-in" data-category="mobile">
+            <div class="portfolio-image"><i class="fas fa-mobile-alt"></i></div>
+            <div class="portfolio-content">
+              <h4 class="portfolio-title"><span data-lang="ar">تطبيق التجارة الإلكترونية</span><span data-lang="en">E-Commerce App</span></h4>
+              <p class="portfolio-category"><span data-lang="ar">تطبيقات الجوال</span><span data-lang="en">Mobile Apps</span></p>
+              <p class="portfolio-description"><span data-lang="ar">تطبيق شامل للتجارة الإلكترونية مع نظام دفع آمن وواجهة مستخدم سهلة</span><span data-lang="en">Full e-commerce app with secure payments and a friendly UI</span></p>
+            </div>
+          </div>
+
+          <div class="portfolio-item fade-in" data-category="web">
+            <div class="portfolio-image"><i class="fas fa-globe"></i></div>
+            <div class="portfolio-content">
+              <h4 class="portfolio-title"><span data-lang="ar">موقع شركة استشارات</span><span data-lang="en">Consulting Company Website</span></h4>
+              <p class="portfolio-category"><span data-lang="ar">المواقع الإلكترونية</span><span data-lang="en">Websites</span></p>
+              <p class="portfolio-description"><span data-lang="ar">موقع إلكتروني احترافي مع لوحة تحكم متكاملة وتصميم متجاوب</span><span data-lang="en">Professional website with integrated admin panel and responsive design</span></p>
+            </div>
+          </div>
+
+          <div class="portfolio-item fade-in" data-category="erp">
+            <div class="portfolio-image"><i class="fas fa-chart-bar"></i></div>
+            <div class="portfolio-content">
+              <h4 class="portfolio-title"><span data-lang="ar">نظام إدارة المخازن</span><span data-lang="en">Inventory Management System</span></h4>
+              <p class="portfolio-category"><span data-lang="ar">أنظمة ERP</span><span data-lang="en">ERP Systems</span></p>
+              <p class="portfolio-description"><span data-lang="ar">نظام متكامل لإدارة المخازن والمبيعات مع تقارير تفصيلية</span><span data-lang="en">End-to-end system for inventory and sales with detailed reports</span></p>
+            </div>
+          </div>
+
+          <div class="portfolio-item fade-in" data-category="marketing">
+            <div class="portfolio-image"><i class="fas fa-bullhorn"></i></div>
+            <div class="portfolio-content">
+              <h4 class="portfolio-title"><span data-lang="ar">حملة تسويقية رقمية</span><span data-lang="en">Digital Marketing Campaign</span></h4>
+              <p class="portfolio-category"><span data-lang="ar">التسويق الرقمي</span><span data-lang="en">Digital Marketing</span></p>
+              <p class="portfolio-description"><span data-lang="ar">حملة تسويقية شاملة زادت المبيعات بنسبة 300% خلال 6 أشهر</span><span data-lang="en">Comprehensive campaign that increased sales by 300% in 6 months</span></p>
+            </div>
+          </div>
+
+          <div class="portfolio-item fade-in" data-category="mobile">
+            <div class="portfolio-image"><i class="fas fa-heart"></i></div>
+            <div class="portfolio-content">
+              <h4 class="portfolio-title"><span data-lang="ar">تطبيق طبي</span><span data-lang="en">Healthcare App</span></h4>
+              <p class="portfolio-category"><span data-lang="ar">تطبيقات الجوال</span><span data-lang="en">Mobile Apps</span></p>
+              <p class="portfolio-description"><span data-lang="ar">تطبيق طبي لحجز المواعيد والاستشارات الطبية عن بُعد</span><span data-lang="en">Telemedicine app for booking appointments and remote consultation</span></p>
+            </div>
+          </div>
+
+          <div class="portfolio-item fade-in" data-category="web">
+            <div class="portfolio-image"><i class="fas fa-graduation-cap"></i></div>
+            <div class="portfolio-content">
+              <h4 class="portfolio-title"><span data-lang="ar">منصة تعليمية</span><span data-lang="en">E-Learning Platform</span></h4>
+              <p class="portfolio-category"><span data-lang="ar">المواقع الإلكترونية</span><span data-lang="en">Websites</span></p>
+              <p class="portfolio-description"><span data-lang="ar">منصة تعليمية تفاعلية مع إدارة الدورات والامتحانات الإلكترونية</span><span data-lang="en">Interactive learning platform with course and exam management</span></p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="main-content">
+    <div class="container">
+      <div class="section">
+        <h2 class="section-title fade-in">
+          <span data-lang="ar">تواصل معنا</span>
+          <span data-lang="en">Contact Us</span>
+        </h2>
+
+        <div class="contact-content">
+          <div class="contact-form slide-in-left">
+            <h3 class="accent">
+              <span data-lang="ar">أرسل لنا رسالة</span>
+              <span data-lang="en">Send Us a Message</span>
+            </h3>
+
+            <form>
+              <div class="form-group">
+                <label for="name">
+                  <span data-lang="ar">الاسم الكامل</span>
+                  <span data-lang="en">Full Name</span>
+                </label>
+                <input type="text" id="name" name="name" required
+                       data-ph-ar="اسمك الكامل" data-ph-en="Your full name" placeholder="اسمك الكامل"/>
+              </div>
+
+              <div class="form-group">
+                <label for="email">
+                  <span data-lang="ar">البريد الإلكتروني</span>
+                  <span data-lang="en">Email</span>
+                </label>
+                <input type="email" id="email" name="email" required
+                       data-ph-ar="example@mail.com" data-ph-en="example@mail.com" placeholder="example@mail.com"/>
+              </div>
+
+              <div class="form-group">
+                <label for="subject">
+                  <span data-lang="ar">الموضوع</span>
+                  <span data-lang="en">Subject</span>
+                </label>
+                <input type="text" id="subject" name="subject" required
+                       data-ph-ar="موضوع الرسالة" data-ph-en="Message subject" placeholder="موضوع الرسالة"/>
+              </div>
+
+              <div class="form-group">
+                <label for="message">
+                  <span data-lang="ar">الرسالة</span>
+                  <span data-lang="en">Message</span>
+                </label>
+                <textarea id="message" name="message" rows="5" required
+                          data-ph-ar="اكتب رسالتك هنا..." data-ph-en="Type your message here..." placeholder="اكتب رسالتك هنا..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary">
+                <i class="fas fa-paper-plane"></i>
+                <span data-lang="ar">إرسال الرسالة</span>
+                <span data-lang="en">Send Message</span>
+              </button>
+            </form>
+          </div>
+
+          <div class="contact-info slide-in-right">
+            <h3 class="accent">
+              <span data-lang="ar">معلومات التواصل</span>
+              <span data-lang="en">Contact Info</span>
+            </h3>
+
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div class="contact-details">
+                <h4><span data-lang="ar">العنوان</span><span data-lang="en">Address</span></h4>
+                <p><span data-lang="ar">جدة المملكة العربية السعودية</span><span data-lang="en">Riyadh, Saudi Arabia</span></p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-phone"></i></div>
+              <div class="contact-details">
+                <h4><span data-lang="ar">الهاتف</span><span data-lang="en">Phone</span></h4>
+                <p><span data-lang="ar">+966 50 123 4567</span><span data-lang="en">+966 50 123 4567</span></p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div class="contact-details">
+                <h4><span data-lang="ar">البريد الإلكتروني</span><span data-lang="en">Email</span></h4>
+                <p><span data-lang="ar">info@codecraft.sa</span><span data-lang="en">info@codecraft.sa</span></p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-clock"></i></div>
+              <div class="contact-details">
+                <h4><span data-lang="ar">ساعات العمل</span><span data-lang="en">Business Hours</span></h4>
+                <p><span data-lang="ar">الأحد - الخميس: 9:00 ص - 6:00 م</span><span data-lang="en">Sun – Thu: 9:00 AM – 6:00 PM</span></p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WhatsApp -->
+  <a href="https://wa.me/966501234567" class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>
+            <span data-lang="ar">CodeCraft</span>
+            <span data-lang="en">CodeCraft</span>
+          </h3>
+          <p>
+            <span data-lang="ar">نحن شركة رائدة في تقديم الحلول التقنية المبتكرة، نساعد الشركات على تحقيق أهدافها الرقمية بكفاءة عالية.</span>
+            <span data-lang="en">We deliver innovative digital solutions that help businesses achieve their goals efficiently.</span>
+          </p>
+          <div class="social-links">
+            <a href="#" aria-label="facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="linkedin"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-section">
+          <h3><span data-lang="ar">خدماتنا</span><span data-lang="en">Services</span></h3>
+          <p><a href="#services"><span data-lang="ar">تطوير التطبيقات</span><span data-lang="en">App Development</span></a></p>
+          <p><a href="#services"><span data-lang="ar">تصميم المواقع</span><span data-lang="en">Web Design</span></a></p>
+          <p><a href="#services"><span data-lang="ar">أنظمة ERP</span><span data-lang="en">ERP Systems</span></a></p>
+          <p><a href="#services"><span data-lang="ar">التسويق الرقمي</span><span data-lang="en">Digital Marketing</span></a></p>
+        </div>
+
+        <div class="footer-section">
+          <h3><span data-lang="ar">روابط مفيدة</span><span data-lang="en">Useful Links</span></h3>
+          <p><a href="#about"><span data-lang="ar">من نحن</span><span data-lang="en">About</span></a></p>
+          <p><a href="#portfolio"><span data-lang="ar">أعمالنا</span><span data-lang="en">Portfolio</span></a></p>
+          <p><a href="#contact"><span data-lang="ar">تواصل معنا</span><span data-lang="en">Contact</span></a></p>
+        </div>
+
+        <div class="footer-section">
+          <h3><span data-lang="ar">تواصل معنا</span><span data-lang="en">Contact</span></h3>
+          <p><i class="fas fa-phone"></i> <span>+966 50 123 4567</span></p>
+          <p><i class="fas fa-envelope"></i> <span>info@codecraft.sa</span></p>
+          <p><i class="fas fa-map-marker-alt"></i> <span><span data-lang="ar">الرياض، السعودية</span><span data-lang="en">Riyadh, Saudi Arabia</span></span></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p><span data-lang="ar"> 2025 CodeCraft. جميع الحقوق محفوظة.</span><span data-lang="en"> 2024 CodeCraft. All rights reserved.</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
